@@ -2,6 +2,9 @@
 
 > 子域名资产过滤与分级系统 —— 让海量子域名变成可直接扫描的高价值目标清单。
 
+<img width="1271" height="1242" alt="Logo" src="https://github.com/user-attachments/assets/3de927d1-3a2f-4883-97a2-79c78d01ba4d" />
+
+
 ## 简介
 
 SubPrune 是红队/渗透测试信息收集阶段的下游过滤层。它接收 `amass`、`subfinder`、`chaos` 等工具产出的大规模子域名列表，通过 **DNS 存活检测 → HTTP 探活 → 内容去重 → 资产评分 → 高级去噪** 的五层流水线，自动剔除噪声、识别镜像站、标记蜜罐与反制页面，最终输出按价值分级的目标清单。
@@ -81,8 +84,9 @@ python -m subprune -i result/ranked.csv -o result_v2 --from-probe --rules my_rul
 > 支持 `--dns-concurrency` / `--http-concurrency` 弹性调节，Linux 下建议 `ulimit -n 65535`。
 
 
+https://github.com/FX42S/SubPrune/blob/master/%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3.md
 
-
+https://github.com/FX42S/SubPrune/blob/master/%E6%8A%80%E6%9C%AF%E6%96%87%E6%A1%A3.md
 
 
 ## 免责声明

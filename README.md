@@ -84,8 +84,13 @@ python -m subprune -i result/ranked.csv -o result_v2 --from-probe --rules my_rul
 > 支持 `--dns-concurrency` / `--http-concurrency` 弹性调节，Linux 下建议 `ulimit -n 65535`。
 
 
+
+
+
+使用文档
 https://github.com/FX42S/SubPrune/blob/master/%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3.md
 
+说明文档
 https://github.com/FX42S/SubPrune/blob/master/%E6%8A%80%E6%9C%AF%E6%96%87%E6%A1%A3.md
 
 

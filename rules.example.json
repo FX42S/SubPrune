@@ -1,0 +1,13 @@
+{
+  "high_value_subdomain": ["admin", "api", "vpn", "mail", "oa", "manage", "console", "dashboard", "sso", "dev", "test", "staging", "jira", "wiki", "git", "jenkins"],
+  "high_value_tech": ["spring", "django", "thinkphp", "weblogic", "shiro", "fastjson", "struts", "wordpress", "laravel", "jenkins", "gitlab", "swagger"],
+  "th_medium": 5.0,
+  "th_low": 2.0,
+  "score_base": 2.0,
+  "honeypot_fast_ms": 50,
+  "honeypot_path_hits": 3,
+  "counter_cluster_min": 5,
+  "simhash_hamming_max": 3,
+  "wildcard_samples": 8,
+  "drop_honeypot": true
+}

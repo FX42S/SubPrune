@@ -1,0 +1,7 @@
+# 核心依赖（Windows / Linux 均有预编译轮子，pip 直装）
+dnspython>=2.4.0     # 异步 DNS 解析（纯 Python）
+aiohttp>=3.9.0       # 异步 HTTP 探活
+mmh3>=4.0.0          # favicon 哈希（Shodan 风格）
+
+# 可选依赖：HTTPS 证书 SAN 解析（评分维度 6）。不装也能跑，该维度自动跳过。
+# cryptography>=41.0.0
